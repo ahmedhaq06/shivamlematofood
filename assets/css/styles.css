@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Shivam Foods — styles
+   Shivam Lemato Food — styles
    Theme: warm orange, cream and white with logo-inspired red, yellow & maroon
    ========================================================================== */
 
@@ -1472,7 +1472,7 @@ textarea:focus-visible {
 }
 .story-stat span { font-size: .76rem; font-weight: 600; line-height: 1.35; color: var(--muted); }
 
-/* ---------- Why Shivam ---------- */
+/* ---------- Why Shivam Lemato Food ---------- */
 .why { padding-top: 98px; padding-bottom: 102px; background: var(--paper); }
 .why__head {
   display: grid;
@@ -2250,6 +2250,7 @@ a.contact-card__value:hover {
   .hero-packet .product-photo { height: 335px; }
   .hero-packet--left .product-photo,
   .hero-packet--right .product-photo { height: 264px; }
+  .hero__chip--flavours { top: 56%; }
 
   .story__grid { grid-template-columns: 1fr; gap: 58px; }
   .story__visual { max-width: 450px; margin-top: 4px; }
@@ -2264,7 +2265,8 @@ a.contact-card__value:hover {
   .impact__copy { max-width: 700px; }
   .impact__stats { max-width: 600px; }
 
-  .wholesale__grid { grid-template-columns: 1fr; gap: 26px; }
+  .wholesale__grid { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .wholesale__info, .wholesale__form { min-width: 0; }
 
   .site-footer__grid { grid-template-columns: 1.25fr 1fr; gap: 36px 40px; }
 }
@@ -2349,7 +2351,7 @@ a.contact-card__value:hover {
   .hero__price-inner strong { font-size: 2.15rem; }
   .hero__price-inner small { margin-bottom: 2px; font-size: .48rem; letter-spacing: .1em; }
   .hero__price-inner em { font-size: .52rem; letter-spacing: .06em; }
-  .hero__chip--flavours { left: 0; top: 41%; gap: 7px; padding: 7px 11px 7px 8px; border-radius: 15px; }
+  .hero__chip--flavours { left: 0; top: 55%; gap: 7px; padding: 7px 11px 7px 8px; border-radius: 15px; }
   .hero__chip--flavours strong { width: 34px; height: 34px; font-size: 1.1rem; }
   .hero__chip--flavours span { font-size: .6rem; }
   .hero__chip--shelf { bottom: 0; gap: 7px; padding: 9px 14px; font-size: .74rem; }
@@ -2559,6 +2561,24 @@ a.contact-card__value:hover {
 }
 .about-hero__title { max-width: 560px; }
 .about-hero__visual { margin-top: 0; }
+
+/* On small screens the full brand name in the About hero heading wraps onto two lines,
+   so the brush squiggle becomes a repeating wavy underline that follows every wrapped line. */
+@media (max-width: 600px) {
+  .about-hero__title { line-height: 1.12; }
+  .about-hero__title .highlight {
+    display: inline;
+    white-space: normal;
+    padding-bottom: 2px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='none'%3E%3Cpath d='M3 8C18 2 30 10 48 6S84 2 102 8 112 9 117 5' fill='none' stroke='%23F47A1F' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: repeat-x;
+    background-position: 0 100%;
+    background-size: 92px 7px;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  .about-hero__title .highlight__squiggle { display: none; }
+}
 
 /* Chapters jump links */
 .about-chapters-section {

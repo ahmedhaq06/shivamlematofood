@@ -1,4 +1,4 @@
-/* Shivam Foods — product data and illustrated packet maker */
+/* Shivam Lemato Food — product data and illustrated packet maker */
 (function () {
   'use strict';
 
@@ -15,7 +15,7 @@
       id: 'full-tanki',
       name: 'Full Tanki',
       photo: 'assets/img/products/full-tanki.webp',
-      photoW: 538,
+      photoW: 661,
       fullName: 'Full Tanki',
       packetLines: ['Full', 'Tanki'],
       packetSize: 44,
@@ -38,7 +38,7 @@
       id: 'mushroom',
       name: 'Mushroom',
       photo: 'assets/img/products/mushroom.webp',
-      photoW: 536,
+      photoW: 695,
       fullName: 'Mushroom',
       packetLines: ['Mushroom'],
       packetSize: 36,
@@ -61,7 +61,7 @@
       id: 'chakna',
       name: 'Chakna',
       photo: 'assets/img/products/chakna.webp',
-      photoW: 506,
+      photoW: 718,
       fullName: 'Chakna',
       packetLines: ['Chakna'],
       packetSize: 44,
@@ -81,31 +81,10 @@
       }
     },
     {
-      id: 'katha',
-      name: 'Katha',
-      fullName: 'Katha',
-      packetLines: ['Katha'],
-      packetSize: 48,
-      typeLabel: 'Crunchy namkeen',
-      category: 'munchies',
-      sf: false,
-      colourName: 'Beetroot',
-      pack: null,
-      price: null,
-      shape: null,
-      ingredients: null,
-      description: 'A crispy, masaledaar namkeen in a bold beetroot-pink pack — a colourful character on the Shivam shelf.',
-      palette: {
-        base: '#B62D63', dark: '#74163F', light: '#F08BB2', seal: '#F8CADB',
-        name: '#FFF8E7', nameStroke: '#560C2C', badgeBg: '#FFF8E7', badgeInk: '#A11B50',
-        cardBg: '#F7D9E5', cardBg2: '#FCEBF2', tagInk: '#74163F', motif: 'beet'
-      }
-    },
-    {
       id: 'hing-chana',
       name: 'Hing Chana',
       photo: 'assets/img/products/hing-chana.webp',
-      photoW: 510,
+      photoW: 707,
       fullName: 'Hing Chana',
       packetLines: ['Hing', 'Chana'],
       packetSize: 44,
@@ -125,31 +104,10 @@
       }
     },
     {
-      id: 'bhujia-chana',
-      name: 'Bhujia Chana',
-      fullName: 'Bhujia Chana',
-      packetLines: ['Bhujia', 'Chana'],
-      packetSize: 41,
-      typeLabel: 'Bhujia chana',
-      category: 'chana',
-      sf: false,
-      colourName: 'Mustard',
-      pack: null,
-      price: null,
-      shape: 'Chana with bhujia',
-      ingredients: 'Chana and bhujia',
-      description: 'A hearty chana-and-bhujia combo with a double crunch — made for long chai breaks and chatpata cravings.',
-      palette: {
-        base: '#DDA021', dark: '#885806', light: '#FFD36A', seal: '#FFE6AC',
-        name: '#3E2100', nameStroke: '', badgeBg: '#FFF8E7', badgeInk: '#6B3B05',
-        cardBg: '#F8E9C5', cardBg2: '#FDF6E3', tagInk: '#6B3B05', motif: 'chanaBhujia'
-      }
-    },
-    {
       id: 'hara-matar',
       name: 'Hara Matar',
       photo: 'assets/img/products/hara-matar.webp',
-      photoW: 574,
+      photoW: 695,
       fullName: 'Hara Matar',
       packetLines: ['Hara', 'Matar'],
       packetSize: 44,
@@ -171,6 +129,8 @@
     {
       id: 'bhujia',
       name: 'Bhujia',
+      photo: 'assets/img/products/bhujia.webp',
+      photoW: 621,
       fullName: 'Bhujia',
       packetLines: ['Bhujia'],
       packetSize: 42,
@@ -192,6 +152,8 @@
     {
       id: 'moong-daal',
       name: 'Moong Daal',
+      photo: 'assets/img/products/moong-daal.webp',
+      photoW: 656,
       fullName: 'Moong Daal',
       packetLines: ['Moong', 'Daal'],
       packetSize: 41,
@@ -213,6 +175,8 @@
     {
       id: 'mixture',
       name: 'Mixture',
+      photo: 'assets/img/products/mixture.webp',
+      photoW: 720,
       fullName: 'Mixture',
       packetLines: ['Mixture'],
       packetSize: 39,
@@ -234,6 +198,8 @@
     {
       id: 'popcorn',
       name: 'Popcorn',
+      photo: 'assets/img/products/popcorn.webp',
+      photoW: 661,
       fullName: 'Popcorn',
       packetLines: ['Popcorn'],
       packetSize: 38,
@@ -255,6 +221,8 @@
     {
       id: 'chura-badam',
       name: 'Chura Badam',
+      photo: 'assets/img/products/chura-badam.webp',
+      photoW: 749,
       fullName: 'Chura (Chura Badam)',
       packetLines: ['Chura', 'Badam'],
       packetSize: 41,
@@ -522,8 +490,8 @@
         <path d="M58 66 Q50 170 60 270 Q67 272 67 263 Q58 170 65 70 Z" fill="#fff" opacity=".2"/>
         <path d="M223 66 Q231 170 220 270 Q213 272 213 263 Q222 170 215 70 Z" fill="#000" opacity=".14"/>
         <circle cx="140" cy="186" r="108" fill="url(#${uid}-glow)"/>
-        <rect x="74" y="67" width="132" height="33" rx="16.5" fill="${p.badgeBg}" opacity=".97"/>
-        <text x="140" y="90.5" text-anchor="middle" font-family="'Baloo 2', 'Trebuchet MS', sans-serif" font-weight="800" font-size="23" fill="${p.badgeInk}">Shivam<tspan font-size="8.6" letter-spacing="1.1" dx="3">FOODS</tspan></text>
+        <rect x="56" y="67" width="168" height="33" rx="16.5" fill="${p.badgeBg}" opacity=".97"/>
+        <text x="140" y="90.5" text-anchor="middle" font-family="'Baloo 2', 'Trebuchet MS', sans-serif" font-weight="800" font-size="23" fill="${p.badgeInk}">Shivam<tspan font-size="8.6" letter-spacing="1.1" dx="3">LEMATO FOOD</tspan></text>
         ${nameMarkup}
         <circle cx="140" cy="231" r="38" fill="#fff" fill-opacity=".2" stroke="#fff" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="3 4"/>
         <g transform="translate(100.4 191.4) scale(0.66)">

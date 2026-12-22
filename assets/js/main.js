@@ -1,4 +1,4 @@
-/* Shivam Foods — interactions */
+/* Shivam Lemato Food — interactions */
 (function () {
   'use strict';
 
@@ -341,7 +341,7 @@
         return '<div class="spec"><dt>' + escapeHTML(spec[0]) + '</dt><dd' + muted + '>' + escapeHTML(spec[1]) + '</dd></div>';
       }).join('');
 
-      const message = 'Namaste Shivam Foods! I\'d like to know more about ' + fullName
+      const message = 'Namaste Shivam Lemato Food! I\'d like to know more about ' + fullName
         + (product.pack ? ' (' + product.pack + ' pack)' : '')
         + '. Could you share the details and wholesale rates?';
       whatsappLink.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
@@ -511,7 +511,7 @@
       }
 
       const lines = [
-        'Namaste Shivam Foods! I would like to make a wholesale enquiry.',
+        'Namaste Shivam Lemato Food! I would like to make a wholesale enquiry.',
         '',
         'Name: ' + name,
         businessField.value.trim() ? 'Shop / Business: ' + businessField.value.trim() : null,
