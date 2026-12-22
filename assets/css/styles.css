@@ -3015,3 +3015,237 @@ a.contact-card__value:hover {
   .snack-pillars li { padding: 14px; }
   .about-cta__card { padding: 36px 18px 38px; }
 }
+
+/* ==========================================================================
+   FAQ, brand snapshot & AEO/GEO content
+   ========================================================================== */
+
+.faq {
+  padding-top: 98px;
+  padding-bottom: 104px;
+  background:
+    radial-gradient(760px 460px at 92% 8%, #FFE9D2 0%, rgba(255, 233, 210, 0) 62%),
+    linear-gradient(180deg, #FFFDFA 0%, #FFF7ED 100%);
+}
+.faq__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 330px) minmax(0, 1fr);
+  align-items: start;
+  gap: 28px;
+  margin-top: 44px;
+}
+.fact-card {
+  position: sticky;
+  top: 100px;
+  padding: 26px 24px 24px;
+  border: 1.5px solid rgba(244, 122, 31, .28);
+  border-radius: 28px;
+  background: linear-gradient(160deg, #FFF5E8 0%, #FFE8D0 100%);
+  box-shadow: 0 18px 40px rgba(110, 20, 15, .08);
+}
+.fact-card__label {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--orange-ink);
+  font-size: .64rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+}
+.fact-card h3 {
+  margin-top: 12px;
+  font-size: 1.7rem;
+  letter-spacing: -.015em;
+}
+.fact-list { margin-top: 16px; }
+.fact-list > div {
+  display: grid;
+  grid-template-columns: 86px minmax(0, 1fr);
+  gap: 12px;
+  padding: 11px 0;
+  border-top: 1px dashed rgba(110, 20, 15, .18);
+}
+.fact-list > div:first-child { border-top: 0; padding-top: 2px; }
+.fact-list dt {
+  font-size: .64rem;
+  font-weight: 800;
+  line-height: 1.5;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--orange-ink);
+}
+.fact-list dd {
+  font-size: .85rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.fact-list dd a {
+  font-weight: 700;
+  color: var(--maroon);
+  text-decoration-color: rgba(244, 122, 31, .5);
+  text-underline-offset: 3px;
+}
+.fact-card__cta { width: 100%; margin-top: 18px; }
+
+.qa-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+.qa-card {
+  padding: 22px 24px 23px;
+  border: 1.5px solid var(--line);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, .88);
+  box-shadow: 0 8px 22px rgba(110, 20, 15, .05);
+  transition: border-color .3s, box-shadow .3s, transform .35s var(--ease);
+}
+.qa-card:hover {
+  border-color: rgba(244, 122, 31, .38);
+  box-shadow: 0 16px 34px rgba(110, 20, 15, .09);
+  transform: translateY(-3px);
+}
+.qa-card h3 {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 1.16rem;
+  line-height: 1.28;
+  letter-spacing: -.01em;
+}
+.qa-card h3::before {
+  content: "Q";
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin-top: 0;
+  border-radius: 8px;
+  background: #FFE1C6;
+  color: var(--orange-ink);
+  font-family: var(--font-body);
+  font-size: .72rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.qa-card p {
+  margin-top: 8px;
+  padding-left: 34px;
+  font-size: .92rem;
+  line-height: 1.68;
+  color: var(--ink-soft);
+}
+
+/* About page brand snapshot */
+.glance {
+  padding-top: 88px;
+  padding-bottom: 92px;
+  background: linear-gradient(180deg, #FFFDFA 0%, #FFF6EC 55%, #FFF2E3 100%);
+}
+.glance__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  align-items: start;
+  gap: 34px;
+  margin-top: 42px;
+}
+.glance .fact-card { position: static; }
+.glance__copy { padding-top: 4px; }
+.glance__copy h3 {
+  font-size: clamp(1.55rem, 2.4vw, 2rem);
+  line-height: 1.15;
+  letter-spacing: -.015em;
+}
+.glance__copy p {
+  margin-top: 14px;
+  font-size: .98rem;
+  line-height: 1.75;
+  color: var(--ink-soft);
+}
+.glance__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+.glance__chips li {
+  padding: 7px 12px;
+  border: 1.5px solid rgba(244, 122, 31, .28);
+  border-radius: 999px;
+  background: #FFF8EF;
+  font-size: .76rem;
+  font-weight: 700;
+  color: var(--orange-ink);
+}
+.glance__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+.glance__faq-kicker {
+  margin-top: 46px;
+  padding-top: 28px;
+  border-top: 1.5px dashed var(--line-strong);
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--maroon-deep);
+}
+.glance .qa-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 18px;
+}
+.glance .qa-card p { padding-left: 0; }
+
+@media (max-width: 980px) {
+  .faq { padding-top: 84px; padding-bottom: 88px; }
+  .faq__layout { grid-template-columns: 1fr; gap: 22px; margin-top: 36px; }
+  .fact-card { position: static; }
+  .fact-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 26px;
+  }
+  .fact-list > div:nth-child(2) { border-top: 0; padding-top: 2px; }
+  .fact-list > div:last-child { grid-column: 1 / -1; }
+  .fact-card__cta { width: auto; }
+
+  .glance { padding-top: 76px; padding-bottom: 82px; }
+  .glance__grid { grid-template-columns: 1fr; gap: 24px; margin-top: 36px; }
+  .glance__copy { padding-top: 0; }
+  .glance .qa-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) {
+  .faq { padding-top: 76px; padding-bottom: 82px; }
+  .faq__layout { margin-top: 32px; }
+  .fact-card { padding: 22px 20px; border-radius: 24px; }
+  .fact-card h3 { font-size: 1.5rem; }
+  .fact-list > div { grid-template-columns: 78px minmax(0, 1fr); gap: 10px; }
+  .qa-card { padding: 18px 18px 19px; border-radius: 20px; }
+  .qa-card h3 { font-size: 1.08rem; }
+  .qa-card p { font-size: .89rem; }
+  .glance { padding-top: 68px; padding-bottom: 74px; }
+  .glance__faq-kicker { margin-top: 34px; padding-top: 24px; font-size: 1.35rem; }
+  .glance__actions .btn { flex: 1 1 auto; }
+}
+
+@media (max-width: 560px) {
+  .fact-list { grid-template-columns: 1fr; }
+  .fact-list > div:nth-child(2) {
+    border-top: 1px dashed rgba(110, 20, 15, .18);
+    padding-top: 11px;
+  }
+  .fact-list > div:last-child { grid-column: auto; }
+  .fact-card__cta { width: 100%; }
+  .qa-card p { padding-left: 0; }
+  .glance__chips li { font-size: .72rem; }
+  .glance__actions .btn { flex: 1 1 100%; }
+}

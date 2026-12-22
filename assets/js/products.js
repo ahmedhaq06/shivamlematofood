@@ -505,7 +505,8 @@
   function productArt(product, options) {
     if (!product.photo) return packetSVG(product, options);
     const opts = options || {};
-    return '<img class="product-photo" src="' + escapeXML(product.photo) + '" alt=""'
+    const alt = (product.fullName || product.name) + ' snack pack by Shivam Lemato Food';
+    return '<img class="product-photo" src="' + escapeXML(product.photo) + '" alt="' + escapeXML(alt) + '"'
       + ' width="' + product.photoW + '" height="760"'
       + (opts.eager ? ' fetchpriority="high"' : ' loading="lazy"')
       + ' decoding="async" draggable="false">';
