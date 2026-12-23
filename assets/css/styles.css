@@ -1718,6 +1718,10 @@ textarea:focus-visible {
   color: var(--ink);
   text-decoration: none;
 }
+.contact-card__value.contact-card__value--address {
+  font-size: 1.18rem;
+  line-height: 1.35;
+}
 a.contact-card__value:hover {
   color: var(--orange-deep);
   text-decoration: underline;

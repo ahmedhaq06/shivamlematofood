@@ -1,14 +1,16 @@
 # Shivam Lemato Food
 
-> Shivam Lemato Food is a homegrown Indian namkeen and snack brand from Sheikhpura, Bihar, founded in 2026 by Rajaram Verma. It offers 10 masaledaar flavours for wholesale, distributor, stockist and retail partners across India.
+> Shivam Lemato Food is a homegrown Indian namkeen and snack brand from Auraia, Lakhisarai, Bihar, founded in 2026 by Rajaram Lalmuni Varma. It offers 10 masaledaar flavours for wholesale, distributor, stockist and retail partners across India.
 
 Key facts:
 - Brand: Shivam Lemato Food
 - Type: Wholesale namkeen and snack brand (product listing only; no online cart, checkout or payment)
 - Founded: 2026
-- Founder: Rajaram Verma (born 11 April 1985), solo founder
+- Founder: Rajaram Lalmuni Varma (born 11 April 1985), solo founder
 - Team: 8 local workers
-- Location: Sheikhpura, Bihar, India
+- Location: Auraia, Lakhisarai, Bihar, India
+- Address: Auraia More, Auraia, Lakhisarai, Bihar 811311, India
+- GSTIN: 10ANWPV6726H1ZH
 - Range: 10 flavours across namkeen, chips, bhujia and puffs
 - Shelf life: 5 months from the date of packaging
 - MRP: From ₹5; some flavours priced on enquiry
@@ -40,4 +42,6 @@ Key facts:
 
 - Phone / WhatsApp: +91 96991 83535
 - Alternate phone: +91 96319 22873
-- Location: Sheikhpura, Bihar, India
+- Location: Auraia, Lakhisarai, Bihar, India
+- Address: Auraia More, Auraia, Lakhisarai, Bihar 811311, India
+- GSTIN: 10ANWPV6726H1ZH
