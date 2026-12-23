@@ -110,8 +110,11 @@
     $$('[data-packet]').forEach(function (slot) {
       const product = SF.getProduct(slot.dataset.packet);
       if (!product) return;
-      slot.classList.toggle('has-photo', !!product.photo);
-      slot.innerHTML = SF.productArt(product, { priceBadge: slot.dataset.price !== 'off', eager: true });
+      const heroProduct = product.heroPhoto
+        ? Object.assign({}, product, { photo: product.heroPhoto, photoW: product.heroPhotoW })
+        : product;
+      slot.classList.toggle('has-photo', !!heroProduct.photo);
+      slot.innerHTML = SF.productArt(heroProduct, { priceBadge: slot.dataset.price !== 'off', eager: true });
     });
   }
 
