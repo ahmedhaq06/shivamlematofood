@@ -15,7 +15,7 @@
       id: 'full-tanki',
       name: 'Full Tanki',
       photo: 'assets/img/products/full-tanki.webp',
-      photoW: 660,
+      photoW: 537,
       heroPhoto: 'assets/img/hero/full-tanki.webp',
       heroPhotoW: 537,
       fullName: 'Full Tanki',
