@@ -2263,6 +2263,8 @@ a.contact-card__value:hover {
   .hero-packet .product-photo { height: 335px; }
   .hero-packet--left .product-photo,
   .hero-packet--right .product-photo { height: 264px; }
+  .hero-packet--back { top: 0; }
+  .hero-packet--main { top: 58%; }
   .hero-packet--back .product-photo { height: 260px; }
   .hero__chip--flavours { top: 56%; }
 
@@ -2353,12 +2355,13 @@ a.contact-card__value:hover {
   .hero__visual { max-width: 440px; height: 450px; }
   .hero__blob { width: 300px; height: 300px; }
   .hero__sunburst { width: 430px; height: 430px; }
-  .hero-packet--main { width: 61%; max-width: 280px; }
+  .hero-packet--main { width: 61%; max-width: 280px; top: 56%; }
   .hero-packet--left { left: 0; top: 14%; width: 42%; max-width: 190px; }
   .hero-packet--right { right: 0; top: 37%; width: 42%; max-width: 190px; }
   .hero-packet .product-photo { height: 232px; }
   .hero-packet--left .product-photo,
   .hero-packet--right .product-photo { height: 176px; }
+  .hero-packet--back { top: -2%; }
   .hero-packet--back .product-photo { height: 190px; }
   .hero-packet--left.has-photo { left: 3%; }
   .hero-packet--right.has-photo { right: 14px; }
