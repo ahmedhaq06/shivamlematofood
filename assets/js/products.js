@@ -246,6 +246,31 @@
         name: '#FFF8E7', nameStroke: '#65122F', badgeBg: '#FFF8E7', badgeInk: '#B02356',
         cardBg: '#FBDDE8', cardBg2: '#FEEDF3', tagInk: '#8A2146', motif: 'chura'
       }
+    },
+    {
+      id: 'masala-kaju',
+      name: 'Masala Kaju',
+      photo: 'assets/img/products/masala-kaju.webp',
+      photoW: 545,
+      heroPhoto: 'assets/img/hero/masala-kaju.webp',
+      heroPhotoW: 545,
+      fullName: 'Masala Kaju',
+      packetLines: ['Masala', 'Kaju'],
+      packetSize: 34,
+      typeLabel: 'Masala kaju namkeen',
+      category: 'munchies',
+      sf: false,
+      colourName: 'Purple & White',
+      pack: '20g',
+      price: 5,
+      shape: 'Masala-coated cashew pieces',
+      ingredients: 'Masala-coated kaju (cashew) snack',
+      description: 'Crunchy cashew pieces coated in a punchy masala — light, crispy and made for every chai break.',
+      palette: {
+        base: '#6A3FA0', dark: '#3B1F68', light: '#A97EDB', seal: '#E4D4F7',
+        name: '#FFF8E7', nameStroke: '#2A124D', badgeBg: '#FFF8E7', badgeInk: '#5B2188',
+        cardBg: '#EADFF7', cardBg2: '#F6F0FC', tagInk: '#4A2378', motif: 'kaju'
+      }
     }
   ];
 
@@ -431,7 +456,27 @@
       </g>
       <g fill="none" stroke="#C9925A" stroke-width="2" stroke-linecap="round">
         <path d="M28 42 Q34 38 40 39"/><path d="M70 31 Q76 29 82 32"/><path d="M36 77 Q42 72 48 73"/><path d="M80 65 Q86 64 91 68"/>
-      </g>`
+      </g>`,
+    kaju: `
+      <g stroke="#7A4A0A" stroke-width="2.6" stroke-linejoin="round">
+        <g transform="translate(42 44) rotate(-28)">
+          <path d="M-14 0 C-14 -14 6 -16 16 -6 C22 0 14 8 6 6 C-2 4 -4 10 -10 10 C-16 10 -16 4 -14 0 Z" fill="#F5C65C"/>
+          <path d="M-8 -2 Q0 -6 8 -1" fill="none" stroke="#FFF2C2" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(82 34) rotate(24)">
+          <path d="M-13 0 C-13 -13 5 -15 15 -6 C21 0 13 8 5 6 C-2 4 -4 9 -9 9 C-15 9 -15 4 -13 0 Z" fill="#FFD77A"/>
+          <path d="M-7 -2 Q0 -6 7 -1" fill="none" stroke="#FFF2C2" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(56 76) rotate(8)">
+          <path d="M-14 0 C-14 -14 6 -16 16 -6 C22 0 14 8 6 6 C-2 4 -4 10 -10 10 C-16 10 -16 4 -14 0 Z" fill="#E8A84B"/>
+          <path d="M-8 -2 Q0 -6 8 -1" fill="none" stroke="#FFE9B0" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(88 84) rotate(-14)">
+          <path d="M-10 0 C-10 -10 4 -12 12 -4 C16 0 10 6 4 5 C-1 4 -3 8 -7 8 C-12 8 -12 3 -10 0 Z" fill="#F5C65C"/>
+          <path d="M-5 -1 Q0 -5 5 -1" fill="none" stroke="#FFF2C2" stroke-width="1.9" stroke-linecap="round"/>
+        </g>
+      </g>
+      <path d="M18 80 Q24 66 38 68 Q34 82 18 80 Z" fill="#3E9147" stroke="#1F5A27" stroke-width="2"/>`
   };
 
   function escapeXML(value) {

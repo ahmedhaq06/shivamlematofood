@@ -1,6 +1,6 @@
 # Shivam Lemato Food
 
-> Shivam Lemato Food is a homegrown Indian namkeen and snack brand from Sheikhpura, Bihar, founded in 2026 by Rajaram Lalmuni Varma. It offers 10 masaledaar flavours for wholesale, distributor, stockist and retail partners across India.
+> Shivam Lemato Food is a homegrown Indian namkeen and snack brand from Sheikhpura, Bihar, founded in 2026 by Rajaram Lalmuni Varma. It offers 11 masaledaar flavours for wholesale, distributor, stockist and retail partners across India.
 
 Key facts:
 - Brand: Shivam Lemato Food
@@ -10,8 +10,8 @@ Key facts:
 - Team: 8 local workers
 - Location: Sheikhpura, Bihar, India
 - GSTIN: 10ANWPV6726H1ZH
-- Range: 10 flavours across namkeen, chips, bhujia and puffs
-- Shelf life: 5 months from the date of packaging
+- Range: 11 flavours across namkeen, chips, bhujia and puffs
+- Shelf life: 2 months from the date of packaging
 - MRP: From ₹5; some flavours priced on enquiry
 - Wholesale: Distributors, super stockists, kirana stores, canteens and retail partners across India
 - Contact: +91 96991 83535 (WhatsApp) and +91 96319 22873 (alternate)
@@ -36,6 +36,7 @@ Key facts:
 - Mixture — namkeen mixture, 20g pack, MRP on enquiry
 - Popcorn — masaledaar popcorn, 20g pack, MRP on enquiry
 - Chura Badam — chura and badam, 20g pack, MRP on enquiry
+- Masala Kaju — masala kaju namkeen, 20g pack, MRP ₹5
 
 ## Contact
 

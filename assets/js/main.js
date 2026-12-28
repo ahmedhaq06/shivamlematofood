@@ -334,7 +334,7 @@
       const specs = [
         ['Pack size', product.pack || 'On enquiry'],
         ['MRP', product.price != null ? '₹' + product.price : 'On enquiry'],
-        ['Shelf life', '5 months from packaging'],
+        ['Shelf life', '2 months from packaging'],
         ['Pack colour', product.colourName],
         ['Shape / format', product.shape || 'On enquiry'],
         ['Ingredients / base', product.ingredients || 'On enquiry']

@@ -607,6 +607,14 @@ textarea:focus-visible {
   transform: rotate(10deg);
   animation: floatRight 7.9s ease-in-out .7s infinite;
 }
+.hero-packet--back {
+  left: 50%;
+  top: -7%;
+  z-index: 1;
+  transform: translateX(-50%) rotate(-3deg);
+  animation: floatBack 8.4s ease-in-out .3s infinite;
+}
+.hero-packet--back .product-photo { height: 295px; }
 
 @keyframes floatMain {
   0%, 100% { transform: translate(-50%, -48%) rotate(0deg); }
@@ -619,6 +627,10 @@ textarea:focus-visible {
 @keyframes floatRight {
   0%, 100% { transform: rotate(10deg) translateY(0); }
   50% { transform: rotate(7deg) translateY(-13px); }
+}
+@keyframes floatBack {
+  0%, 100% { transform: translateX(-50%) rotate(-3deg) translateY(0); }
+  50% { transform: translateX(-50%) rotate(-1deg) translateY(-10px); }
 }
 @keyframes spinCentered {
   from { transform: translate(-50%, -50%) rotate(0deg); }
@@ -2186,6 +2198,7 @@ a.contact-card__value:hover {
   .hero-packet .product-photo { height: 292px; }
   .hero-packet--left .product-photo,
   .hero-packet--right .product-photo { height: 234px; }
+  .hero-packet--back .product-photo { height: 250px; }
 }
 
 @media (max-width: 980px) {
@@ -2250,6 +2263,7 @@ a.contact-card__value:hover {
   .hero-packet .product-photo { height: 335px; }
   .hero-packet--left .product-photo,
   .hero-packet--right .product-photo { height: 264px; }
+  .hero-packet--back .product-photo { height: 260px; }
   .hero__chip--flavours { top: 56%; }
 
   .story__grid { grid-template-columns: 1fr; gap: 58px; }
@@ -2345,6 +2359,7 @@ a.contact-card__value:hover {
   .hero-packet .product-photo { height: 232px; }
   .hero-packet--left .product-photo,
   .hero-packet--right .product-photo { height: 176px; }
+  .hero-packet--back .product-photo { height: 190px; }
   .hero-packet--left.has-photo { left: 3%; }
   .hero-packet--right.has-photo { right: 14px; }
   .hero__price { top: 1%; right: 1%; width: 106px; height: 106px; }
@@ -2501,6 +2516,7 @@ a.contact-card__value:hover {
   .hero-packet .product-photo { height: 205px; }
   .hero-packet--left .product-photo,
   .hero-packet--right .product-photo { height: 156px; }
+  .hero-packet--back .product-photo { height: 165px; }
   .hero__chip--shelf { font-size: .66rem; padding: 7px 11px; }
   .hero-stat { padding: 0 7px; }
   .hero-stat strong { font-size: 1.38rem; }
@@ -2522,6 +2538,7 @@ a.contact-card__value:hover {
   .hero-packet--main { animation: none !important; transform: translate(-50%, -48%) !important; }
   .hero-packet--left { animation: none !important; transform: rotate(-11deg) !important; }
   .hero-packet--right { animation: none !important; transform: rotate(10deg) !important; }
+  .hero-packet--back { animation: none !important; transform: translateX(-50%) rotate(-3deg) !important; }
   .hero__sunburst { animation: none !important; transform: translate(-50%, -50%) !important; }
   .hero__price-burst, .hero__doodle--ring, .modal__art .packet-svg, .modal__art .product-photo { animation: none !important; }
   .ticker { width: 100%; margin-left: 0; transform: none; }
